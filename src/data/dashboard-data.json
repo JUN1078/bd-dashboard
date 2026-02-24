@@ -1,0 +1,143 @@
+{
+  "metadata": {
+    "reportDate": "2026-02-24",
+    "dataStatus": "Final",
+    "lastUpdated": "2026-02-24T08:00:00Z",
+    "currency": "USD",
+    "fiscalYear": 2026
+  },
+  "scenarios": {
+    "conservative": {
+      "label": "Conservative",
+      "quarterlyTargets": {
+        "Q1": 1200000,
+        "Q2": 1500000,
+        "Q3": 1800000,
+        "Q4": 2000000
+      }
+    },
+    "base": {
+      "label": "Base",
+      "quarterlyTargets": {
+        "Q1": 1500000,
+        "Q2": 1900000,
+        "Q3": 2200000,
+        "Q4": 2800000
+      }
+    },
+    "aggressive": {
+      "label": "Aggressive",
+      "quarterlyTargets": {
+        "Q1": 1800000,
+        "Q2": 2400000,
+        "Q3": 2800000,
+        "Q4": 3500000
+      }
+    }
+  },
+  "quarters": {
+    "Q1": {
+      "actualRevenue": 1350000,
+      "openPipeline": 980000,
+      "closedWonDeals": 14,
+      "isCurrent": false,
+      "isForecast": false
+    },
+    "Q2": {
+      "actualRevenue": 1620000,
+      "openPipeline": 2100000,
+      "closedWonDeals": 18,
+      "isCurrent": true,
+      "isForecast": false
+    },
+    "Q3": {
+      "actualRevenue": 0,
+      "openPipeline": 3400000,
+      "closedWonDeals": 0,
+      "isCurrent": false,
+      "isForecast": true
+    },
+    "Q4": {
+      "actualRevenue": 0,
+      "openPipeline": 2800000,
+      "closedWonDeals": 0,
+      "isCurrent": false,
+      "isForecast": true
+    }
+  },
+  "opportunities": {
+    "avgDealSize": 95000,
+    "overallWinRate": 0.28,
+    "conversionRateLeadToOpp": 0.18,
+    "stages": [
+      { "name": "Prospect",    "count": 84, "totalValue": 7980000 },
+      { "name": "Qualified",   "count": 52, "totalValue": 4940000 },
+      { "name": "Discovery",   "count": 38, "totalValue": 3610000 },
+      { "name": "Proposal",    "count": 24, "totalValue": 2280000 },
+      { "name": "Negotiation", "count": 15, "totalValue": 1425000 },
+      { "name": "Closing",     "count": 8,  "totalValue": 760000  }
+    ]
+  },
+  "leads": {
+    "inboundFraction": 0.60,
+    "outboundFraction": 0.40,
+    "channels": [
+      {
+        "name": "Organic Search",
+        "type": "inbound",
+        "monthlyLeads": 420,
+        "costPerLead": 18,
+        "conversionRate": 0.22,
+        "status": "active"
+      },
+      {
+        "name": "Paid Search",
+        "type": "inbound",
+        "monthlyLeads": 310,
+        "costPerLead": 65,
+        "conversionRate": 0.19,
+        "status": "active"
+      },
+      {
+        "name": "Content / Blog",
+        "type": "inbound",
+        "monthlyLeads": 180,
+        "costPerLead": 22,
+        "conversionRate": 0.15,
+        "status": "active"
+      },
+      {
+        "name": "LinkedIn Ads",
+        "type": "outbound",
+        "monthlyLeads": 95,
+        "costPerLead": 110,
+        "conversionRate": 0.24,
+        "status": "active"
+      },
+      {
+        "name": "Cold Outreach",
+        "type": "outbound",
+        "monthlyLeads": 200,
+        "costPerLead": 35,
+        "conversionRate": 0.12,
+        "status": "active"
+      },
+      {
+        "name": "Events / Webinars",
+        "type": "outbound",
+        "monthlyLeads": 60,
+        "costPerLead": 180,
+        "conversionRate": 0.30,
+        "status": "active"
+      },
+      {
+        "name": "Referral",
+        "type": "inbound",
+        "monthlyLeads": 45,
+        "costPerLead": 12,
+        "conversionRate": 0.42,
+        "status": "active"
+      }
+    ]
+  }
+}
